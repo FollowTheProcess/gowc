@@ -1,6 +1,6 @@
 module go.followtheprocess.codes/gowc
 
-go 1.26
+go 1.27
 
 require (
 	go.followtheprocess.codes/cli v0.21.1
